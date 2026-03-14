@@ -1,19 +1,25 @@
 {
   "manifest_version": 3,
-  "name": "Offline AI Assistant",
+  "name": "Offline AI Chat",
   "version": "1.0.0",
-  "description": "Run AI models locally in your browser",
-  "permissions": ["sidePanel", "scripting"],
-  "action": {
-    "default_title": "Offline AI Assistant"
+  "description": "ChatGPT-like assistant that runs 100% offline using WebLLM.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
   },
   "background": {
-    "service_worker": "src/background/service-worker.js"
+    "service_worker": "background/service-worker.js",
+    "type": "module"
   },
   "side_panel": {
-    "default_path": "src/sidepanel/index.html"
+    "default_path": "sidepanel/index.html"
   },
-  "host_permissions": [
-    "<all_urls>"
+  "action": {
+    "default_title": "Open Offline AI"
+  },
+  "permissions": [
+    "sidePanel",
+    "storage"
   ]
 }
