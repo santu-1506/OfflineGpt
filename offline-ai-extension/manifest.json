@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Offline AI Assistant",
+  "version": "1.0.0",
+  "description": "Run AI models locally in your browser",
+  "permissions": ["sidePanel", "scripting"],
+  "action": {
+    "default_title": "Offline AI Assistant"
+  },
+  "background": {
+    "service_worker": "src/background/service-worker.js"
+  },
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}
